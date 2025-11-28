@@ -1,0 +1,17 @@
+node? node --version
+install typescript: npm i -g typescript //globale
+tsc -v
+npm i typescript // projet
+index.ts
+{
+    
+}
+tsc index.ts //transpiler
+creation de index.js
+tsc -h  //help
+tsc -w index.ts // pour le watch: le compilateur vous suit 
+
+tsc --init
+ "rootDir": "./src", //les ts
+"outDir": "./dist",  // les js
+tsc -w
